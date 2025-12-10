@@ -6,9 +6,13 @@
   <title>Brohouse — Tahlil</title>
   <style>
     body{margin:0;background:#0b1220;font-family:Inter,Arial;color:#e6eef8;padding:24px}
-    .panel{background:rgba(255,255,255,0.03);padding:20px;margin-bottom:18px;border-radius:12px}
-    h1{color:#f59e0b;font-size:20px;margin:0 0 10px 0}
+    .panel{background:rgba(255,255,255,0.03);padding:20px;margin-bottom:18px;border-radius:12px;transition:transform 0.3s, box-shadow 0.3s}
+    .panel:hover{transform:translateY(-6px);box-shadow:0 12px 24px rgba(0,0,0,0.6)}
+    h1{color:#f59e0b;font-size:20px;margin:0 0 10px 0;transition:color 0.3s}
+    h1:hover{color:#ef4444}
     ul{margin:6px 0 0 18px;line-height:1.6}
+    .bar-container{height:6px;background:#1f2937;border-radius:4px;margin-top:4px;overflow:hidden}
+    .bar{height:6px;background:#f59e0b;border-radius:4px;width:0;transition:width 1s ease-in-out}
   </style>
 </head>
 <body>
@@ -16,9 +20,15 @@
   <section class="panel">
     <h1>Auditoriya yoshi</h1>
     <ul>
-      <li>18–25 yosh: 50% <div style="height:6px;background:#1f2937;border-radius:4px;margin-top:4px;"><div style="width:50%;height:6px;background:#f59e0b;border-radius:4px"></div></div></li>
-      <li>26–35 yosh: 35% <div style="height:6px;background:#1f2937;border-radius:4px;margin-top:4px;"><div style="width:35%;height:6px;background:#f59e0b;border-radius:4px"></div></div></li>
-      <li>36–45 yosh: 15% <div style="height:6px;background:#1f2937;border-radius:4px;margin-top:4px;"><div style="width:15%;height:6px;background:#f59e0b;border-radius:4px"></div></div></li>
+      <li>18–25 yosh: 50%
+        <div class="bar-container"><div class="bar" style="width:50%"></div></div>
+      </li>
+      <li>26–35 yosh: 35%
+        <div class="bar-container"><div class="bar" style="width:35%"></div></div>
+      </li>
+      <li>36–45 yosh: 15%
+        <div class="bar-container"><div class="bar" style="width:15%"></div></div>
+      </li>
     </ul>
   </section>
 
@@ -77,6 +87,16 @@
       <li>CTA kuchsiz</li>
     </ul>
   </section>
+
+  <script>
+    window.addEventListener('load',()=>{
+      document.querySelectorAll('.bar').forEach(bar=>{
+        let w = bar.style.width;
+        bar.style.width='0';
+        setTimeout(()=>{bar.style.width=w},100);
+      });
+    });
+  </script>
 
 </body>
 </html>
