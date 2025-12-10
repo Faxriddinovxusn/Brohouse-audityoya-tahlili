@@ -1,0 +1,65 @@
+{
+  "admins": [
+    {
+      "id": 6028715926,
+      "added_by": 6028715926,
+      "timestamp": 1765123335.2153423
+    }
+  ],
+  "barbers": [
+    {
+      "id": 1765128043053,
+      "name": "Sardor",
+      "note": "5 yillik tajriba ga ega professional mutaxasis",
+      "username": "XusniddinWR"
+    }
+  ],
+  "tariffs": {
+    "Turmaklash": 100.0,
+    "Soch turmaklash": {
+      "price": 100.0,
+      "note": "Arzonku"
+    },
+    "Soch": {
+      "price": 1000.0,
+      "note": "Zornjz"
+    },
+    "Olish": {
+      "price": 100.0,
+      "note": "Makades"
+    }
+  },
+  "bookings": [
+    {
+      "user_id": 7694496588,
+      "user_name": "Chql",
+      "user_username": "Husniddin112h",
+      "comment": "/remove_barber",
+      "status": "pending",
+      "id": 1765125289654,
+      "created_at": 1765125289.6542053
+    },
+    {
+      "user_id": 7694496588,
+      "user_name": "Chql",
+      "user_username": "Husniddin112h",
+      "comment": "Husniddin. Turmaklash. \n12 semtabr. \nBoraman",
+      "barber_id": null,
+      "id": 1765127305893,
+      "status": "pending",
+      "created_at": 1765127305.8930748
+    },
+    {
+      "user_id": 7694496588,
+      "user_name": "Husniddin",
+      "user_username": "Husniddin112h",
+      "phone": "+998901234567",
+      "note": "Idnsnsisjsnsn eetaga 9 ga borakan",
+      "tariff": null,
+      "status": "pending",
+      "id": 1765129068380,
+      "created_at": 1765129068.3807724
+    }
+  ],
+  "users": {}
+}
